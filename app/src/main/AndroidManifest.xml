@@ -1,0 +1,20 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.hshrivas.usbtether">
+
+    <application
+        android:label="USB Tether"
+        android:icon="@mipmap/ic_launcher"
+        android:allowBackup="true">
+
+        <service
+            android:name=".UsbTetherTileService"
+            android:label="USB Tether"
+            android:icon="@drawable/ic_usb"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+        </service>
+
+    </application>
+</manifest>
